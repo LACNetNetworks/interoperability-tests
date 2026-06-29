@@ -1,0 +1,15 @@
+{
+  "protected": "eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsInR5cCI6ImFwcGxpY2F0aW9uL2RpZGNvbW0tZW5jcnlwdGVkK2pzb24iLCJhcHYiOiJ5VVNHaWQ0cjlyM0thSHJKR0hBc2hsM3NiZGE5aGE5bUxTTENlN2ZhS0JVIiwiZXBrIjp7Imt0eSI6Ik9LUCIsImNydiI6IlgyNTUxOSIsIngiOiJyQ1F0M21HbmlqTHRfVXFWc2l5V2dZSGVsbmhUUDVRVkRmbldEbEJ0a1VZIn0sImVuYyI6IkEyNTZHQ00ifQ",
+  "iv": "iW8I3shIJKVH_8FV",
+  "ciphertext": "zDT-NXdjbGtMBxpxKKOYyfjKKQ6X3lNPliMdSiEZN6tIhi57SlCdkQMvXmNpuwTPk9xtE5CUKk2CHRs85BNGUq-mriZbUB0T4VS1S9LaMPvIRnO9erryNWSj3gTdaMOB7NDI_1A1UKpcowDwEIWTs9Iac-_qI7ruCC4pOZ65bapx0hTkHgTmkp6mB7-TmUtbYp7OnRde1MQIXovFw9U31O6dcLlSvcrI1vJ3QPx9lDwW3-v8de-H-EZix-ltMEKecPeiNpI5RC6KBpOYfsiP7rcAdi85tYlqLdsY5HPCZzywQ8bDPG-lKr0pmlKonTLoWy9JsGTD8FPZptByAfYF_Q",
+  "tag": "CQqLEsBVjrMw3xtENkHEQg",
+  "recipients": [
+    {
+      "encrypted_key": "l6mUxEJy16-bp6xxTakQ9q-c3YOejE1nmORZmKKzJEWeNs7cJwg0SA",
+      "header": {
+        "kid": "did:lac:openprotest:0x3c1a2ccf51db43c83c9c3d2de1b303a285d95298#vm-1",
+        "apv": "yUSGid4r9r3KaHrJGHAshl3sbda9ha9mLSLCe7faKBU"
+      }
+    }
+  ]
+}
